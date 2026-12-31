@@ -84,3 +84,8 @@ MLDN is proprietary and free of charge, for personal and commercial use. In shor
 
 Open an [issue](https://github.com/kd-11/neurotic-mldn/issues) with the GPU, the driver version, the API, the render and
 output resolution, the model, and what the log callback and `mldnGetLastError` said.
+
+## Support the project
+
+MLDN is free to use. If you would like to support its development, you can do so on
+[Patreon](https://www.patreon.com/kd-11) or [Ko-fi](https://ko-fi.com/kd117).

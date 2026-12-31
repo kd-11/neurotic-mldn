@@ -1,0 +1,18 @@
+# Binaries are attached to the releases, never committed.
+/bin/
+/lib/
+*.dll
+*.lib
+*.exp
+*.exe
+*.obj
+*.pdb
+*.zip
+
+# Sample scenes and output
+*.mldnscene
+*.png
+*.raw
+
+build/
+.vs/
